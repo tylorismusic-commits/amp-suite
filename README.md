@@ -187,6 +187,21 @@ in `tools/requirements.txt`. Generated factory IRs are CC0.
 - `docs/nam.md` — NAM model loader, folders and sample-rate handling
 - `docs/ir-provenance.md` — cab reference and CC0 generation policy
 
+## Roadmap
+
+1. More amps, cabinets and artist-style recipes.
+2. More factory preset packs and listening tests.
+3. Windows CLAP/VST3 packaging, following the Pedal Suite reference port.
+
+### Deferred until the Windows builds are out
+
+- **Stereo input / bus operation.** Accept a true stereo input and process both
+  channels independently, so the amp (and its cab/effects) can sit on a bus -
+  drum bus, synth bus, mix bus - instead of only a single guitar. Needs
+  per-channel amp and cab instances, stereo-linked controls and metering, and a
+  clear rule for the mono-only blocks (gate, 808, some effects). The Pedal Suite
+  tempo-sync work can be reused for this suite's delay and reverb afterwards.
+
 ## License
 
 GPL-3.0-or-later. The Jost font is OFL. See `THIRD_PARTY_NOTICES.md`.
